@@ -4,7 +4,7 @@
  */
 
 /* --------------------------------------------------------------------------
- * GOOGLE ANALYTICS 4 - the gtag.js tag (G-9S1R6ERCWM) is in every page <head>
+ * GOOGLE ANALYTICS 4 - the gtag.js tag (G-XGLLGQ1KB5) is in every page <head>
  * with Consent Mode v2 (analytics_storage denied by default). The cookie
  * banner below switches consent on "Accepter" / off on "Refuser".
  * -------------------------------------------------------------------------- */
