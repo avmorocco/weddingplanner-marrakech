@@ -1,0 +1,19 @@
+# Backlog
+
+## En attente du propriétaire
+- [ ] Confirmer qu'une demande test du formulaire de contact arrive dans Gmail (envoi réel depuis OVH jamais vérifié).
+- [ ] Page budget : budget minimum, mode de calcul des honoraires, 2–3 exemples réels (lieu, invités, budget).
+- [ ] Google Business Profile : créer/revendiquer (catégorie Wedding planner), même adresse et téléphone que le site, demander des avis.
+- [ ] Donner accès à la propriété GA4 de G-9S1R6ERCWM au compte Google connecté à Composio (lecteur suffit).
+- [ ] Demander l'indexation dans Search Console : location-mobilier.html, location-decoration.html, en/rental-tents-staging.html, guide/se-marier-au-maroc.html.
+- [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
+
+## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [ ] `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
+- [ ] `en/team.html` (supprimée, 301 vers `/en/`) reçoit encore des impressions « marrakech wedding planner » : rien à faire, suivre la disparition.
+- [ ] `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
+- [ ] Requête « location chapiteaux marrakech » : envisager le mot « chapiteau » sur la page Tentes si le propriétaire confirme qu'il loue des chapiteaux.
+- [ ] Requête « decoration mariage marrakech » : page Décoration en position ~65.
+
+## Fait
+- 26/11 PR #1 formulaire de devis par e-mail + H1 thèmes ; PR #2 guide « Se marier au Maroc » ; PR #3 Tentes + Décoration ; PR #4 Mobilier + Location.
