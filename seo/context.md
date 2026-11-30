@@ -8,7 +8,7 @@ Mis en place le 30/11/2026 à la demande du propriétaire.
 - Hébergement OVH. Tout envoi sur `main` part en ligne automatiquement (workflow `.github/workflows/deploy-ovh.yml`, SFTP, identifiants dans les secrets GitHub).
 - Formulaires de devis : `envoi-devis.php` (mail vers ocrewedding.marrakech@gmail.com), repli `mailto:`. Script `assets/js/main.js` (version en cache `?v=` dans toutes les pages).
 - Coordonnées (ne pas modifier sans le propriétaire) : +212 656 394 642 (téléphone et WhatsApp), ocrewedding.marrakech@gmail.com, Avenue Mohammed VI, Quartier Hivernage, Marrakech. Zone : Marrakech et tout le Maroc.
-- Analytics : balise G-9S1R6ERCWM présente sur le site, mais la propriété GA4 n'est PAS accessible via Composio (compte « Master Key ») au 30/11/2026.
+- Analytics : nouvelle propriété GA4 créée le 30/11/2026 dans le compte « Master key » : `properties/566351147`, flux web `G-XGLLGQ1KB5` (PR #5 remplace l'ancienne balise G-9S1R6ERCWM, inaccessible). Données à partir de la mise en ligne de la PR #5.
 
 ## Règles du propriétaire
 1. **Aucune mise en ligne sans son accord.** Chaque amélioration = une branche `seo/<sujet>` depuis `main` + une PR. On fusionne seulement quand il répond « OK PR n ». L'autopilot ne fusionne jamais seul.
@@ -21,6 +21,7 @@ Mis en place le 30/11/2026 à la demande du propriétaire.
 
 ## Données
 - Search Console via Composio : outil `GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, compte `google_search_console_unsee-lanas`, `site_url` = `https://www.weddingplanner-marrakech.com/`. Données à partir du 17/11/2026 ; les 2–3 derniers jours sont incomplets.
+- Analytics via Composio : `GOOGLE_ANALYTICS_RUN_REPORT`, compte `google_analytics_yok-revue`, `property` = `properties/566351147` (lecture seule ; la connexion n'a pas le droit de modifier). À inclure dans chaque rapport hebdo dès qu'il y a des données : utilisateurs, sessions, pages vues (7 j vs 7 j), sessions par canal (dont recherche organique et assistants IA), pages d'entrée, événements `generate_lead` (méthodes quote_form_server, quote_form_email, quote_form_whatsapp, whatsapp_link). Seules les visites ayant accepté les cookies sont comptées (mode de consentement).
 - Volumes de mots-clés : non disponibles (Distribb est configuré pour AV CONNECT). Google Ads Keyword Planner via Composio (`GOOGLEADS_*`, Maroc = geoTargetConstants/2504) possible en lecture seule, sans créer de campagne.
 
 ## Positionnement et pages cibles
