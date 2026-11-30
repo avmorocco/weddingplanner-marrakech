@@ -5,7 +5,7 @@
 - [ ] Page budget : budget minimum, mode de calcul des honoraires, 2–3 exemples réels (lieu, invités, budget).
 - [ ] Google Business Profile : créer/revendiquer (catégorie Wedding planner), même adresse et téléphone que le site, demander des avis.
 - [ ] Donner accès à la propriété GA4 de G-9S1R6ERCWM au compte Google connecté à Composio (lecteur suffit).
-- [ ] Demander l'indexation dans Search Console : location-mobilier.html, location-decoration.html, en/rental-tents-staging.html, guide/se-marier-au-maroc.html.
+- [ ] Demander l'indexation (Search Console) : mariages.html (prioritaire), theme/mariage-boheme.html, en/theme/arabian-nights-wedding.html, en/guide/getting-married-in-morocco.html, en/gallery.html, mentions-legales.html (ancienne note d'avis encore en cache).
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
