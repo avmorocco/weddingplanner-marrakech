@@ -110,6 +110,8 @@ Estates & Sanctuaries
 
 ## Wedding Venues in Marrakech
 
+[See all wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html)
+
 Our confidential black book brings together Morocco's most prestigious architectural wonders.
 
 Palmeraie

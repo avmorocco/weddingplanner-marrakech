@@ -110,6 +110,8 @@ Domaines & Sanctuaires
 
 ## Lieux de mariage à Marrakech
 
+[Voir tous les lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html)
+
 Notre carnet d'adresses confidentiel réunit les trésors architecturaux les plus prestigieux du Maroc.
 
 Palmeraie
