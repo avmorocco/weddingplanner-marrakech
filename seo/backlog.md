@@ -5,16 +5,18 @@
 - [ ] Page budget : budget minimum, mode de calcul des honoraires, 2–3 exemples réels (lieu, invités, budget).
 - [ ] Google Business Profile : créer/revendiquer (catégorie Wedding planner), même adresse et téléphone que le site, demander des avis.
 - [ ] Relier Analytics à Search Console (Administration → Associations Search Console).
-- [ ] Demander l'indexation (Search Console) : mariages.html (prioritaire), theme/mariage-boheme.html, en/theme/arabian-nights-wedding.html, en/guide/getting-married-in-morocco.html, en/gallery.html, mentions-legales.html (ancienne note d'avis encore en cache).
+- [ ] Demander l'indexation de mentions-legales.html (dernière exploration le 09/11, ancienne note d'avis encore en cache). Les 5 autres pages sont indexées depuis le 30/11.
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
-- [ ] PRIORITÉ (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
-- [ ] `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
+- [ ] Pages en position 5–16 avec peu d'impressions (mariage-jardin-secret 5,4 ; location-tentes 8,5 ; en/rental-decor 8 ; mariage-boheme 12,3 ; location-bougies-lumieres 15,2 ; location-art-de-la-table 15,7) : vérifier titre et description pour donner envie de cliquer.
+- [x] PR #6 ouverte le 07/12. (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
+- [x] PR #7 ouverte le 07/12 (H1 accueil FR/EN). `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
 - [ ] `en/team.html` (supprimée, 301 vers `/en/`) reçoit encore des impressions « marrakech wedding planner » : rien à faire, suivre la disparition.
 - [ ] `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
 - [ ] Requête « location chapiteaux marrakech » : envisager le mot « chapiteau » sur la page Tentes si le propriétaire confirme qu'il loue des chapiteaux.
 - [ ] Requête « decoration mariage marrakech » : page Décoration en position ~65.
 
 ## Fait
+- 07/12 PR #6 (guide, intertitres questions) et PR #7 (H1 accueil) proposées, en attente d'accord.
 - 26/11 PR #1 formulaire de devis par e-mail + H1 thèmes ; PR #2 guide « Se marier au Maroc » ; PR #3 Tentes + Décoration ; PR #4 Mobilier + Location.
