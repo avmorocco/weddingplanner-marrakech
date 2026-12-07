@@ -1,6 +1,6 @@
-# Getting Married in Morocco as a Foreigner – Legal Steps & Marrakech Ceremony
+# How to Get Married in Morocco as a Foreigner – Legal Steps
 
-Canonical: [Getting Married in Morocco as a Foreigner – Legal Steps & Marrakech Ceremony](https://www.weddingplanner-marrakech.com/en/guide/getting-married-in-morocco.html)
+Canonical: [How to Get Married in Morocco as a Foreigner – Legal Steps](https://www.weddingplanner-marrakech.com/en/guide/getting-married-in-morocco.html)
 
 Locale: en
 
@@ -20,7 +20,7 @@ Civil marriage, consulate or symbolic ceremony in Marrakech: the rules to know b
 
 Key points
 
-## In short
+## How to get married in Morocco
 
 Two foreign nationals who are not Moroccan generally cannot have a civil marriage before the Moroccan authorities. Most foreign couples therefore marry legally at home, or at their consulate where this is possible, and then hold a symbolic, secular or religious ceremony in Marrakech.
 
@@ -38,7 +38,7 @@ In practice, the civil marriage takes place in your home country before or after
 
 Case 2
 
-## One partner is a Moroccan national
+## Marrying a Moroccan national
 
 A marriage under Moroccan law is concluded by two adouls (Islamic law notaries) after authorisation from the family court. The UK government sets out the conditions: a foreign man must be Muslim or convert to Islam; a foreign woman must be Christian, Jewish or Muslim.
 
