@@ -9,3 +9,4 @@
 - 2026-12-07 Passage hebdo : site OK ; GSC 28/11–04/12 = 4 clics, 332 impressions, pos. 58,5 (vs 1 / 168 / 69,1) ; 5 pages indexées depuis le 30/11 ; GA4 1 session. PR #6 et #7 ouvertes.
 - 2026-12-07 PR #6 et #7 fusionnées avec l'accord du propriétaire, déploiements réussis et vérifiés en ligne (H1 accueil FR/EN, intertitres du guide FR/EN, 42 URL en 200).
 - 2026-12-07 Méthode vidéo « keyword planner + keyword map » appliquée : volumes Google Ads relevés (seo/keyword-map.md). PR #8 ouverte (titre mariages FR, H2 lieux FR/EN).
+- 2026-12-07 PR #8 fusionnée et vérifiée en ligne. PR #9 ouverte : page lieux de mariage FR/EN (13 lieux, faits publics, sans photos d'établissements).
