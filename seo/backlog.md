@@ -10,6 +10,12 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [ ] Photos libres (Wikimedia Commons) pour la page lieux, demandées par le propriétaire le 07/12. Téléchargement bloqué le 07/12 (HTTP 429, retry-after 605 s sur upload.wikimedia.org depuis l'adresse de la session). Réessayer (curl un fichier à la fois, attendre), ou utiliser les fichiers envoyés par le propriétaire. Vérifier visuellement chaque photo avant usage ; crédit « Photo : auteur, licence, via Wikimedia Commons » avec lien vers la page du fichier.
+  - La Mamounia : https://commons.wikimedia.org/wiki/File:La_Mamounia_garden.jpg (CC BY-SA 4.0, Pi3.124) ; https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_l%27h%C3%B4tel_La_Mamounia.jpg (CC BY 2.0, martinvarsavsky)
+  - Four Seasons : https://commons.wikimedia.org/wiki/File:DL2A_Four_Seasons_Marrakech_45.jpg et _4.jpg (CC BY-SA 3.0, Didierlefort)
+  - Palais Namaskar : https://commons.wikimedia.org/wiki/File:Palais_namaskar_au_marrakech.jpg (CC BY-SA 4.0, Hamza El Hakym)
+  - Désert d'Agafay (catégorie, pas un lieu précis) : https://commons.wikimedia.org/wiki/File:Agafay_Desert,_Morocco,_20250125_1819_7292.jpg (CC BY 4.0, Jakub Hałun)
+  - Aucune photo libre trouvée : Royal Mansour (le résultat « Royal Mansour Meridien » est à Casablanca, à exclure), Mandarin Oriental, Fairmont, Selman, Amanjena, Beldi, Palais Rhoul, Caravan Agafay, Scarabeo, Kasbah Tamadot.
 - [x] PR #8 ouverte le 07/12 : titre mariages FR + H2 « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech » (volumes Google Ads, voir seo/keyword-map.md).
 - [x] PR #9 ouverte le 07/12 : page « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech », 13 lieux (demande du propriétaire). Suite : photos des lieux à obtenir (dossiers de presse des hôtels ou photos des mariages du propriétaire), liens officiels manquants pour La Mamounia, Palais Namaskar, Beldi, Palais Rhoul, Scarabeo.
 - [ ] « mariage au maroc / mariage marocain » (2 900/mois) : demander au propriétaire s'il organise des mariages marocains traditionnels (henné, negafa) avant toute page.

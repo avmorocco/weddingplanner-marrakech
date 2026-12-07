@@ -11,3 +11,4 @@
 - 2026-12-07 Méthode vidéo « keyword planner + keyword map » appliquée : volumes Google Ads relevés (seo/keyword-map.md). PR #8 ouverte (titre mariages FR, H2 lieux FR/EN).
 - 2026-12-07 PR #8 fusionnée et vérifiée en ligne. PR #9 ouverte : page lieux de mariage FR/EN (13 lieux, faits publics, sans photos d'établissements).
 - 2026-12-07 PR #9 fusionnée et vérifiée en ligne (pages lieux FR/EN en 200, sitemap 44 URL, lien depuis Mariages). Photos des établissements non copiées (droits d'auteur) ; pistes proposées au propriétaire : dossiers de presse, ses propres photos, Wikimedia Commons sous licence libre.
+- 2026-12-07 Recherche Wikimedia Commons : 5 photos libres candidates (La Mamounia ×2, Four Seasons ×2, Palais Namaskar) + 1 paysage Agafay ; téléchargement bloqué par la limite de débit de Wikimedia. Reporté au backlog.
