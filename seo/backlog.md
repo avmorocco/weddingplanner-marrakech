@@ -18,5 +18,5 @@
 - [ ] Requête « decoration mariage marrakech » : page Décoration en position ~65.
 
 ## Fait
-- 07/12 PR #6 (guide, intertitres questions) et PR #7 (H1 accueil) proposées, en attente d'accord.
+- 07/12 PR #6 (guide, intertitres questions) et PR #7 (H1 accueil) fusionnées et en ligne.
 - 26/11 PR #1 formulaire de devis par e-mail + H1 thèmes ; PR #2 guide « Se marier au Maroc » ; PR #3 Tentes + Décoration ; PR #4 Mobilier + Location.

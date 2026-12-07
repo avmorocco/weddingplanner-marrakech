@@ -7,3 +7,4 @@
 - 2026-11-30 PR #5 fusionnée et vérifiée en ligne : balise G-XGLLGQ1KB5 sur les 42 pages du sitemap et la page 404. Données Analytics à partir du 30/11/2026.
 - 2026-12-03 Méthode « questions longues » testée (vidéo du propriétaire) : 0 requête de 8 mots et plus (site trop jeune) ; avec 4 mots et plus, opportunité « how to get married in morocco » (13 impr., pos. 50,7). Ajoutée au backlog et à la routine hebdo.
 - 2026-12-07 Passage hebdo : site OK ; GSC 28/11–04/12 = 4 clics, 332 impressions, pos. 58,5 (vs 1 / 168 / 69,1) ; 5 pages indexées depuis le 30/11 ; GA4 1 session. PR #6 et #7 ouvertes.
+- 2026-12-07 PR #6 et #7 fusionnées avec l'accord du propriétaire, déploiements réussis et vérifiés en ligne (H1 accueil FR/EN, intertitres du guide FR/EN, 42 URL en 200).
