@@ -14,9 +14,9 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 [Topic map](https://www.weddingplanner-marrakech.com/llm/topics/home.md) · [Complete scoped map](https://www.weddingplanner-marrakech.com/sitemap.md)
 
-Wedding Planner de Luxe & Scénographie
+L'Art de Célébrer l'Éternel
 
-**L'Art de Célébrer l'Éternel à Marrakech**
+**Wedding Planner de luxe à Marrakech**
 
 Des mariages de prestige et des réceptions haute couture conçus sur-mesure au cœur des plus beaux palais, riads et déserts du Maroc.
 

@@ -14,9 +14,9 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 [Topic map](https://www.weddingplanner-marrakech.com/llm/topics/home.md) · [Complete scoped map](https://www.weddingplanner-marrakech.com/sitemap.md)
 
-Luxury Wedding Planner & Scenography
+The Art of Celebrating Eternity
 
-**The Art of Celebrating Eternity in Marrakech**
+**Luxury Wedding Planner in Marrakech**
 
 Prestigious destination weddings and bespoke haute-couture celebrations crafted within Morocco's most breathtaking palaces, riads, and desert landscapes.
 
