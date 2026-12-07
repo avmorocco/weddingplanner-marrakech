@@ -20,7 +20,7 @@ Mariage civil, consulat ou cérémonie symbolique à Marrakech : les règles à 
 
 L'essentiel
 
-## En bref
+## Comment se marier au Maroc ?
 
 Deux étrangers non marocains ne peuvent en général pas se marier civilement devant les autorités marocaines. La plupart des couples étrangers se marient donc civilement dans leur pays, ou au consulat quand c'est possible, puis célèbrent à Marrakech une cérémonie symbolique, laïque ou religieuse.
 
@@ -38,7 +38,7 @@ En pratique, le mariage civil a lieu dans votre pays avant ou après le voyage, 
 
 Cas 2
 
-## Un partenaire de nationalité marocaine
+## Se marier avec un partenaire marocain
 
 Le mariage selon le droit marocain est conclu par deux adouls (notaires de droit musulman), après l'autorisation du tribunal de la famille. Le gouvernement britannique précise les conditions : si le partenaire étranger est un homme, il doit être musulman ou se convertir ; si c'est une femme, elle doit être chrétienne, juive ou musulmane.
 
