@@ -1,6 +1,6 @@
-# Mariages de Prestige à Marrakech – Formules, Lieux & Accompagnement
+# Mariage à Marrakech – Formules, Lieux de Réception & Organisation
 
-Canonical: [Mariages de Prestige à Marrakech – Formules, Lieux & Accompagnement](https://www.weddingplanner-marrakech.com/mariages.html)
+Canonical: [Mariage à Marrakech – Formules, Lieux de Réception & Organisation](https://www.weddingplanner-marrakech.com/mariages.html)
 
 Locale: fr
 
@@ -108,7 +108,7 @@ Pour les célébrations royales s'étendant sur 3 jours : Welcome Dinner d'Orien
 
 Domaines & Sanctuaires
 
-## Les Plus Beaux Décors de Marrakech
+## Lieux de mariage à Marrakech
 
 Notre carnet d'adresses confidentiel réunit les trésors architecturaux les plus prestigieux du Maroc.
 

@@ -108,7 +108,7 @@ For royal celebrations spanning 3 days: Oriental Welcome Dinner, enchanting Wedd
 
 Estates & Sanctuaries
 
-## Marrakech's Most Breathtaking Venues
+## Wedding Venues in Marrakech
 
 Our confidential black book brings together Morocco's most prestigious architectural wonders.
 
