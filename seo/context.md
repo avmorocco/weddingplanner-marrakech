@@ -26,6 +26,8 @@ Mis en place le 30/11/2026 à la demande du propriétaire.
 - Volumes de mots-clés : non disponibles (Distribb est configuré pour AV CONNECT). Google Ads Keyword Planner via Composio (`GOOGLEADS_*`, Maroc = geoTargetConstants/2504) possible en lecture seule, sans créer de campagne.
 
 ## Positionnement et pages cibles
+Volumes réels : voir `seo/keyword-map.md` (Planificateur Google Ads, 07/12/2026). À rafraîchir chaque mois avec GOOGLEADS_GENERATE_KEYWORD_HISTORICAL_METRICS (compte googleads_tana-guardo, géos 2504/2250/2826/2840, lecture seule, ne jamais créer de campagne).
+
 | Requêtes | Page cible |
 |---|---|
 | wedding planner marrakech / marrakech wedding planner(s) / wedding planners in marrakech | `/` (FR) et `/en/` |

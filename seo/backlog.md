@@ -9,6 +9,9 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [x] PR #8 ouverte le 07/12 : titre mariages FR + H2 « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech » (volumes Google Ads, voir seo/keyword-map.md).
+- [ ] Page dédiée « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech » (320 + 260 + 170 recherches/mois) : besoin du propriétaire (types de lieux réellement proposés, capacités, photos).
+- [ ] « mariage au maroc / mariage marocain » (2 900/mois) : demander au propriétaire s'il organise des mariages marocains traditionnels (henné, negafa) avant toute page.
 - [ ] Pages en position 5–16 avec peu d'impressions (mariage-jardin-secret 5,4 ; location-tentes 8,5 ; en/rental-decor 8 ; mariage-boheme 12,3 ; location-bougies-lumieres 15,2 ; location-art-de-la-table 15,7) : vérifier titre et description pour donner envie de cliquer.
 - [x] PR #6 ouverte le 07/12. (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
 - [x] PR #7 ouverte le 07/12 (H1 accueil FR/EN). `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
