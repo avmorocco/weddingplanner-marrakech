@@ -10,7 +10,7 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
-- [x] PR #10 ouverte le 11/12 : fil d'Ariane dédoublé et sans nom (signalé par le rapport SEO des 5 sites, session d'Av). En attente de « OK PR 10 ».
+- [x] PR #10 fusionnée le 11/12 et vérifiée en ligne : fil d'Ariane unique et nommé sur les 46 pages.
 - [ ] Photos libres (Wikimedia Commons) pour la page lieux, demandées par le propriétaire le 07/12. Téléchargement bloqué le 07/12 (HTTP 429, retry-after 605 s sur upload.wikimedia.org depuis l'adresse de la session). Réessayer (curl un fichier à la fois, attendre), ou utiliser les fichiers envoyés par le propriétaire. Vérifier visuellement chaque photo avant usage ; crédit « Photo : auteur, licence, via Wikimedia Commons » avec lien vers la page du fichier.
   - La Mamounia : https://commons.wikimedia.org/wiki/File:La_Mamounia_garden.jpg (CC BY-SA 4.0, Pi3.124) ; https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_l%27h%C3%B4tel_La_Mamounia.jpg (CC BY 2.0, martinvarsavsky)
   - Four Seasons : https://commons.wikimedia.org/wiki/File:DL2A_Four_Seasons_Marrakech_45.jpg et _4.jpg (CC BY-SA 3.0, Didierlefort)

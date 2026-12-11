@@ -14,3 +14,4 @@
 - 2026-12-07 Recherche Wikimedia Commons : 5 photos libres candidates (La Mamounia ×2, Four Seasons ×2, Palais Namaskar) + 1 paysage Agafay ; téléchargement bloqué par la limite de débit de Wikimedia. Reporté au backlog.
 - 2026-12-07 Consigne du propriétaire mémorisée : continuer la recherche de photos libres Wikimedia pour la page lieux à chaque passage de l'autopilot (section « Routine permanente » de seo/context.md).
 - 2026-12-11 Rapport SEO 5 sites (autre session d'Av) : « éléments sans nom » Breadcrumbs = BreadcrumbList dupliquée et sans name sur 18 pages ; PR #10 ouverte (46 pages). Visibilité faible / liens externes : relève d'Av (GBP, annuaires, presse).
+- 2026-12-11 PR #10 fusionnée avec l'accord du propriétaire, déploiement réussi, vérifiée en ligne.
