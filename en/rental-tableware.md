@@ -1,10 +1,10 @@
-# Tableware – Event Rental in Marrakech
+# Tableware & Glassware Rental for Weddings in Marrakech
 
-Canonical: [Tableware – Event Rental in Marrakech](https://www.weddingplanner-marrakech.com/en/rental-tableware.html)
+Canonical: [Tableware & Glassware Rental for Weddings in Marrakech](https://www.weddingplanner-marrakech.com/en/rental-tableware.html)
 
 Locale: en
 
-Purpose: Tableware for rent in Marrakech: plates, chargers, cutlery, wine glasses, flutes, coupes and hand-blown beldi glasses.
+Purpose: Rent plates, glasses, cutlery, chargers, carafes and serving stands for weddings and events in Marrakech. Delivery across Morocco, set-up included.
 
 Content updated: 2026-11-26
 
@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Exclusive Marrakech Catalogue
 
-**Tableware**
+**Tableware Rental in Marrakech**
 
 Plates, chargers, cutlery, wine glasses, flutes, coupes and hand-blown beldi glasses.
 
@@ -423,3 +423,39 @@ On request
 Set of silver serving pieces: teapots, trays and accessories. Materials and colours: silver.
 
 On request
+
+Good to know
+
+## Set a festive table
+
+Plates, chargers, glasses, flutes, cutlery, carafes and serving stands: everything to set a seated dinner, a cocktail or a buffet, for a wedding or a gala dinner.
+
+Every item can be rented on its own or with the rest of our catalogue, and our team installs it on site.
+
+[Table Linen](https://www.weddingplanner-marrakech.com/en/rental-table-linen.html) · [Candles & Lights](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html) · [Furniture](https://www.weddingplanner-marrakech.com/en/rental-furniture.html) · [All collections](https://www.weddingplanner-marrakech.com/en/rental.html)
+
+## Frequently asked questions
+
+### Where do you deliver?
+
+We deliver in Marrakech and throughout Morocco.
+
+### How far in advance should we book?
+
+We recommend booking 3 months in advance. For a closer date, contact us and we will check availability.
+
+### Is set-up included?
+
+Yes, set-up is included: our team installs the equipment on site.
+
+### Is there a minimum order?
+
+No, there is no minimum order: you can rent a single item or a complete installation.
+
+### Do you require a deposit?
+
+No, we do not require a security deposit.
+
+### How do I get a price?
+
+Add the items you like with “+ Add to quote”, then send your request, or message us directly on WhatsApp: we will reply with a detailed quote.

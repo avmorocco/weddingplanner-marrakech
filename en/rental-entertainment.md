@@ -1,10 +1,10 @@
-# Entertainment – Event Rental in Marrakech
+# Wedding Entertainment in Marrakech: Musicians, Gnawa, Amariya
 
-Canonical: [Entertainment – Event Rental in Marrakech](https://www.weddingplanner-marrakech.com/en/rental-entertainment.html)
+Canonical: [Wedding Entertainment in Marrakech: Musicians, Gnawa, Amariya](https://www.weddingplanner-marrakech.com/en/rental-entertainment.html)
 
 Locale: en
 
-Purpose: Entertainment for rent in Marrakech: traditional musicians, tea master, dancers, amariya carriers, live band, food trucks and games.
+Purpose: Entertainment for weddings and events in Marrakech: Andalusian orchestra, Gnawa, Dakka Marrakchia, Ahouach, amariya bearers, dancers, fire jugglers and food trucks.
 
 Content updated: 2026-11-26
 
@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Exclusive Marrakech Catalogue
 
-**Entertainment**
+**Wedding & Event Entertainment in Marrakech**
 
 Traditional musicians, tea master, dancers, amariya carriers, live band, food trucks and games.
 
@@ -135,3 +135,39 @@ On request
 Ready-to-use sound and lighting with a technician.
 
 On request
+
+Good to know
+
+## Bring your wedding to life
+
+Traditional music (Ahouach, Dakka Marrakchia, Tarab Andalusian orchestra, Gnawa), live band, amariya bearers and ceremonial seats, dancers, fire jugglers, tea master and food stands: something for every moment, from the guests' arrival to the end of the night.
+
+Each act can be booked on its own or with the rest of our catalogue.
+
+[Furniture](https://www.weddingplanner-marrakech.com/en/rental-furniture.html) · [Candles & Lights](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html) · [Weddings](https://www.weddingplanner-marrakech.com/en/weddings.html) · [All collections](https://www.weddingplanner-marrakech.com/en/rental.html)
+
+## Frequently asked questions
+
+### Where do you deliver?
+
+We deliver in Marrakech and throughout Morocco.
+
+### How far in advance should we book?
+
+We recommend booking 3 months in advance. For a closer date, contact us and we will check availability.
+
+### Is set-up included?
+
+Yes, set-up is included: our team installs the equipment on site.
+
+### Is there a minimum order?
+
+No, there is no minimum order: you can rent a single item or a complete installation.
+
+### Do you require a deposit?
+
+No, we do not require a security deposit.
+
+### How do I get a price?
+
+Add the items you like with “+ Add to quote”, then send your request, or message us directly on WhatsApp: we will reply with a detailed quote.

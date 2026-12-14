@@ -1,10 +1,10 @@
-# Linge de Table – Location événementielle à Marrakech
+# Location de nappes et serviettes pour mariage à Marrakech
 
-Canonical: [Linge de Table – Location événementielle à Marrakech](https://www.weddingplanner-marrakech.com/location-linge-de-table.html)
+Canonical: [Location de nappes et serviettes pour mariage à Marrakech](https://www.weddingplanner-marrakech.com/location-linge-de-table.html)
 
 Locale: fr
 
-Purpose: Location linge de table à Marrakech : nappes, housses de mange-debout et serviettes, unies, rayées ou brodées, et linge sur mesure.
+Purpose: Location de nappes et de serviettes de table pour mariages et événements à Marrakech. Livraison dans tout le Maroc, montage compris.
 
 Content updated: 2026-11-26
 
@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Catalogue Exclusif Marrakech
 
-**Linge de Table**
+**Location de linge de table à Marrakech**
 
 Nappes, housses de mange-debout et serviettes, unies, rayées ou brodées, et linge sur mesure.
 
@@ -177,3 +177,39 @@ Sur devis
 Nappes et serviettes confectionnées sur mesure dans la couleur et le tissu de votre choix. Matières et couleurs : lin.
 
 Sur devis
+
+Bon à savoir
+
+## Habiller vos tables
+
+Nappes et serviettes en plusieurs coloris et matières, pour accorder vos tables au thème du mariage et au reste de la décoration.
+
+Chaque article se loue seul ou avec le reste de notre catalogue, et nos équipes l'installent sur place.
+
+[Art de la Table](https://www.weddingplanner-marrakech.com/location-art-de-la-table.html) · [Décoration](https://www.weddingplanner-marrakech.com/location-decoration.html) · [Mobilier](https://www.weddingplanner-marrakech.com/location-mobilier.html) · [Toutes les collections](https://www.weddingplanner-marrakech.com/location.html)
+
+## Questions fréquentes
+
+### Où livrez-vous ?
+
+Nous livrons à Marrakech et dans tout le Maroc.
+
+### Combien de temps à l'avance faut-il réserver ?
+
+Nous conseillons de réserver 3 mois à l'avance. Pour une date plus proche, contactez-nous : nous vérifions les disponibilités.
+
+### Le montage est-il compris ?
+
+Oui, le montage est compris : nos équipes installent le matériel sur place.
+
+### Y a-t-il un minimum de commande ?
+
+Non, il n'y a pas de minimum de commande : vous pouvez louer un seul article comme une installation complète.
+
+### Faut-il verser une caution ?
+
+Non, nous ne demandons pas de caution.
+
+### Comment obtenir un prix ?
+
+Ajoutez les articles qui vous intéressent avec « + Ajouter au devis », puis envoyez votre demande, ou écrivez-nous directement sur WhatsApp : nous vous répondons avec un devis détaillé.
