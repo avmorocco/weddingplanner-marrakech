@@ -17,3 +17,4 @@
 - 2026-12-11 PR #10 fusionnée avec l'accord du propriétaire, déploiement réussi, vérifiée en ligne.
 - 2026-12-14 Passage hebdo : site OK ; GSC 05–11/12 = 1 clic, 354 impressions, pos. 59,1 (vs 4 / 332 / 58,5) ; guides en progression ; GA4 6 sessions dont 1 assistant IA et 1 generate_lead. PR #11 ouverte. Photos Wikimedia : toujours 429.
 - 14/12 : PR #11 fusionnée (OK propriétaire), déployée et vérifiée en ligne (8 pages 200, nouveaux titres).
+- 14/12 : téléchargement Wikimedia arrêté après 11 essais (HTTP 429 persistant sur upload.wikimedia.org, thumb.wikimedia.org bloqué). Réessayer au prochain autopilot (script wm_dl.py, liste des photos dans le backlog).
