@@ -1,10 +1,10 @@
-# Animations – Location événementielle à Marrakech
+# Animations de mariage à Marrakech : musiciens, Gnaoua, amariya
 
-Canonical: [Animations – Location événementielle à Marrakech](https://www.weddingplanner-marrakech.com/location-animations.html)
+Canonical: [Animations de mariage à Marrakech : musiciens, Gnaoua, amariya](https://www.weddingplanner-marrakech.com/location-animations.html)
 
 Locale: fr
 
-Purpose: Location animations à Marrakech : musiciens traditionnels, maître de thé, danseuses, porteurs d'amariya, groupe live, food trucks et jeux.
+Purpose: Animations pour mariages et événements à Marrakech : orchestre andalou, Gnaoua, Dakka Marrakchia, Ahouach, porteurs d'amariya, danseuses, jongleurs de feu et food trucks.
 
 Content updated: 2026-11-26
 
@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Catalogue Exclusif Marrakech
 
-**Animations**
+**Animations de mariage et d'événement à Marrakech**
 
 Musiciens traditionnels, maître de thé, danseuses, porteurs d'amariya, groupe live, food trucks et jeux.
 
@@ -135,3 +135,39 @@ Sur devis
 Sonorisation et mise en lumière prêtes à l'emploi, avec technicien.
 
 Sur devis
+
+Bon à savoir
+
+## Animer votre mariage
+
+Musique traditionnelle (Ahouach, Dakka Marrakchia, orchestre Tarab andalou, Gnaoua), groupe live, porteurs d'amariya et sièges cérémoniels, danseuses, jongleurs de feu, maître de thé et stands gourmands : de quoi rythmer chaque moment, de l'arrivée des invités à la fin de soirée.
+
+Chaque animation se réserve seule ou avec le reste de notre catalogue.
+
+[Mobilier](https://www.weddingplanner-marrakech.com/location-mobilier.html) · [Bougies & Lumières](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html) · [Mariages](https://www.weddingplanner-marrakech.com/mariages.html) · [Toutes les collections](https://www.weddingplanner-marrakech.com/location.html)
+
+## Questions fréquentes
+
+### Où livrez-vous ?
+
+Nous livrons à Marrakech et dans tout le Maroc.
+
+### Combien de temps à l'avance faut-il réserver ?
+
+Nous conseillons de réserver 3 mois à l'avance. Pour une date plus proche, contactez-nous : nous vérifions les disponibilités.
+
+### Le montage est-il compris ?
+
+Oui, le montage est compris : nos équipes installent le matériel sur place.
+
+### Y a-t-il un minimum de commande ?
+
+Non, il n'y a pas de minimum de commande : vous pouvez louer un seul article comme une installation complète.
+
+### Faut-il verser une caution ?
+
+Non, nous ne demandons pas de caution.
+
+### Comment obtenir un prix ?
+
+Ajoutez les articles qui vous intéressent avec « + Ajouter au devis », puis envoyez votre demande, ou écrivez-nous directement sur WhatsApp : nous vous répondons avec un devis détaillé.

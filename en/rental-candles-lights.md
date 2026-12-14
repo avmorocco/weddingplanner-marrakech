@@ -1,10 +1,10 @@
-# Candles & Lights – Event Rental in Marrakech
+# Candle, Lantern & Lighting Rental for Events in Marrakech
 
-Canonical: [Candles & Lights – Event Rental in Marrakech](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html)
+Canonical: [Candle, Lantern & Lighting Rental for Events in Marrakech](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html)
 
 Locale: en
 
-Purpose: Candles & Lights for rent in Marrakech: lanterns, chandeliers, cordless lamps, candle holders and string lights to set your event aglow.
+Purpose: Rent chandeliers, lamps, cordless lamps, candle holders, hurricane lamps and candles for weddings and events in Marrakech. Delivery across Morocco, set-up included.
 
 Content updated: 2026-11-26
 
@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Exclusive Marrakech Catalogue
 
-**Candles & Lights**
+**Candle & Lighting Rental in Marrakech**
 
 Lanterns, chandeliers, cordless lamps, candle holders and string lights to set your event aglow.
 
@@ -297,3 +297,39 @@ On request
 Garden torch to light walkways and entrances. Materials and colours: black, wood, metal.
 
 On request
+
+Good to know
+
+## Light up your evening
+
+Chandeliers, lamps, cordless lamps, candle holders, hurricane lamps and candles: light sets the mood of a dinner, a riad courtyard or a desert camp.
+
+Every item can be rented on its own or with the rest of our catalogue, and our team installs it on site.
+
+[Tents & Staging](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html) · [Tableware](https://www.weddingplanner-marrakech.com/en/rental-tableware.html) · [Decor](https://www.weddingplanner-marrakech.com/en/rental-decor.html) · [All collections](https://www.weddingplanner-marrakech.com/en/rental.html)
+
+## Frequently asked questions
+
+### Where do you deliver?
+
+We deliver in Marrakech and throughout Morocco.
+
+### How far in advance should we book?
+
+We recommend booking 3 months in advance. For a closer date, contact us and we will check availability.
+
+### Is set-up included?
+
+Yes, set-up is included: our team installs the equipment on site.
+
+### Is there a minimum order?
+
+No, there is no minimum order: you can rent a single item or a complete installation.
+
+### Do you require a deposit?
+
+No, we do not require a security deposit.
+
+### How do I get a price?
+
+Add the items you like with “+ Add to quote”, then send your request, or message us directly on WhatsApp: we will reply with a detailed quote.
