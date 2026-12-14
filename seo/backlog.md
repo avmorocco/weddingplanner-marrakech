@@ -10,6 +10,7 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [x] PR #11 ouverte le 14/12 : Bougies, Art de la table, Linge, Animations (FR/EN), en attente de « OK PR 11 ».
 - [x] PR #10 fusionnée le 11/12 et vérifiée en ligne : fil d'Ariane unique et nommé sur les 46 pages.
 - [ ] Photos libres (Wikimedia Commons) pour la page lieux, demandées par le propriétaire le 07/12. Téléchargement bloqué le 07/12 (HTTP 429, retry-after 605 s sur upload.wikimedia.org depuis l'adresse de la session). Réessayer (curl un fichier à la fois, attendre), ou utiliser les fichiers envoyés par le propriétaire. Vérifier visuellement chaque photo avant usage ; crédit « Photo : auteur, licence, via Wikimedia Commons » avec lien vers la page du fichier.
   - La Mamounia : https://commons.wikimedia.org/wiki/File:La_Mamounia_garden.jpg (CC BY-SA 4.0, Pi3.124) ; https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_l%27h%C3%B4tel_La_Mamounia.jpg (CC BY 2.0, martinvarsavsky)
@@ -19,7 +20,7 @@
   - Aucune photo libre trouvée : Royal Mansour (le résultat « Royal Mansour Meridien » est à Casablanca, à exclure), Mandarin Oriental, Fairmont, Selman, Amanjena, Beldi, Palais Rhoul, Caravan Agafay, Scarabeo, Kasbah Tamadot.
 - [x] PR #8 ouverte le 07/12 : titre mariages FR + H2 « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech » (volumes Google Ads, voir seo/keyword-map.md).
 - [x] PR #9 ouverte le 07/12 : page « Lieux de mariage à Marrakech » / « Wedding Venues in Marrakech », 13 lieux (demande du propriétaire). Suite : photos des lieux à obtenir (dossiers de presse des hôtels ou photos des mariages du propriétaire), liens officiels manquants pour La Mamounia, Palais Namaskar, Beldi, Palais Rhoul, Scarabeo.
-- [ ] « mariage au maroc / mariage marocain » (2 900/mois) : demander au propriétaire s'il organise des mariages marocains traditionnels (henné, negafa) avant toute page.
+- [ ] « mariage au maroc / mariage marocain » (2 900/mois) : la page Animations propose déjà porteurs d'amariya et sièges cérémoniels (mida). Demander au propriétaire s'il organise des mariages marocains traditionnels complets (henné, negafa, tenues) avant toute page dédiée.
 - [ ] Pages en position 5–16 avec peu d'impressions (mariage-jardin-secret 5,4 ; location-tentes 8,5 ; en/rental-decor 8 ; mariage-boheme 12,3 ; location-bougies-lumieres 15,2 ; location-art-de-la-table 15,7) : vérifier titre et description pour donner envie de cliquer.
 - [x] PR #6 ouverte le 07/12. (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
 - [x] PR #7 ouverte le 07/12 (H1 accueil FR/EN). `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
