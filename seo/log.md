@@ -16,3 +16,4 @@
 - 2026-12-11 Rapport SEO 5 sites (autre session d'Av) : « éléments sans nom » Breadcrumbs = BreadcrumbList dupliquée et sans name sur 18 pages ; PR #10 ouverte (46 pages). Visibilité faible / liens externes : relève d'Av (GBP, annuaires, presse).
 - 2026-12-11 PR #10 fusionnée avec l'accord du propriétaire, déploiement réussi, vérifiée en ligne.
 - 2026-12-14 Passage hebdo : site OK ; GSC 05–11/12 = 1 clic, 354 impressions, pos. 59,1 (vs 4 / 332 / 58,5) ; guides en progression ; GA4 6 sessions dont 1 assistant IA et 1 generate_lead. PR #11 ouverte. Photos Wikimedia : toujours 429.
+- 14/12 : PR #11 fusionnée (OK propriétaire), déployée et vérifiée en ligne (8 pages 200, nouveaux titres).
