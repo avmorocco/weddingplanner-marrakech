@@ -22,7 +22,9 @@ An enchanted interlude in a historic riad, between murmuring spring fountains an
 
 The Theme's Narrative
 
-## Botanical Poetry & Timeless Sanctuary
+## How do you plan a secret garden wedding in Marrakech?
+
+A secret garden wedding takes place in the courtyard of a private riad in the Medina, dressed with rose petals on the pool, eucalyptus canopies and candles along the balconies. We choose the riad with you and handle the florals, lighting and intimate live music.
 
 Behind the carved cedar doors of the Medina alleys lie hidden sanctuaries of peace, where nature and Hispano-Moorish architecture merge.
 

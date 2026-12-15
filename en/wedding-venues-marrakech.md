@@ -20,7 +20,9 @@ Palaces, Palmeraie estates, desert camps and Atlas kasbahs: the places where we 
 
 Choosing well
 
-## Which venue for your wedding?
+## What are the best wedding venues in Marrakech?
+
+The best wedding venues in Marrakech fall into five groups: the city's palace hotels (Royal Mansour, La Mamounia, Four Seasons…), private Palmeraie estates (Amanjena, Palais Namaskar…), Agafay Desert camps, Atlas kasbahs and Medina riads. The right choice depends on your guest count, style and season; we visit the venue with you before any booking.
 
 The venue sets the tone for the whole wedding: a palace in town, a private Palmeraie estate, a night in the Agafay Desert or a kasbah facing the Atlas. Here are the venues we can propose, grouped by type.
 

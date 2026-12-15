@@ -20,7 +20,9 @@ Palaces, domaines de la Palmeraie, campements du désert et kasbahs de l'Atlas :
 
 Bien choisir
 
-## Quel lieu pour votre mariage ?
+## Quels sont les meilleurs lieux de mariage à Marrakech ?
+
+Les meilleurs lieux de mariage à Marrakech se répartissent en cinq familles : les palaces de la ville (Royal Mansour, La Mamounia, Four Seasons…), les domaines privés de la Palmeraie (Amanjena, Palais Namaskar…), les campements du désert d'Agafay, les kasbahs de l'Atlas et les riads de la Médina. Le bon choix dépend du nombre d'invités, du style souhaité et de la saison ; nous visitons le lieu avec vous avant toute réservation.
 
 Le lieu donne le ton de tout le mariage : un palace en ville, un domaine privatisé dans la Palmeraie, une nuit dans le désert d'Agafay ou une kasbah face à l'Atlas. Voici les adresses que nous pouvons vous proposer, classées par type de lieu.
 
