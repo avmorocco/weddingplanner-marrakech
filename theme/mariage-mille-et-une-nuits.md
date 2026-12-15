@@ -22,7 +22,9 @@ Le faste des palais d'Orient et l'enchantement des légendes califales réinvent
 
 L'Histoire du Thème
 
-## Opulence Royale & Splendeur Orientale
+## Comment organiser un mariage Mille et Une Nuits à Marrakech ?
+
+Un mariage Mille et Une Nuits se tient dans les salons d'un palais ou les jardins d'un domaine de la Palmeraie, transformés par des lanternes en laiton, des tentures de velours et des allées de tapis marocains. Nous concevons toute la scénographie, l'éclairage et le déroulé de la soirée, jusqu'au feu d'artifice.
 
 Conçu pour les couples désireux d'offrir à leurs convives une immersion théâtrale grandiose, ce thème rend hommage à la splendeur des grandes dynasties marocaines.
 

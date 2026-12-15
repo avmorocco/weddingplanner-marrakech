@@ -22,7 +22,9 @@ Une parenthèse enchantée au creux d'un riad historique, entre murmures de font
 
 L'Histoire du Thème
 
-## Poésie Végétale & Refuge Intemporel
+## Comment organiser un mariage jardin secret à Marrakech ?
+
+Un mariage jardin secret se célèbre dans le patio d'un riad privatisé de la Médina, habillé de pétales de roses sur le bassin, de tonnelles d'eucalyptus et de bougies sur les balcons. Nous choisissons le riad avec vous et prenons en charge la décoration florale, l'éclairage et la musique intimiste.
 
 Derrière les lourdes portes en cèdre sculpté des ruelles de la Médina se dissimulent des havres de paix insoupçonnés, où la nature et l'architecture hispano-mauresque fusionnent.
 

@@ -22,7 +22,9 @@ The opulence of Oriental palaces and the magic of caliphate legends reinvented w
 
 The Theme's Narrative
 
-## Royal Opulence & Oriental Splendor
+## How do you plan an Arabian Nights wedding in Marrakech?
+
+An Arabian Nights wedding is held in palace salons or Palmeraie estate gardens, transformed with brass lanterns, velvet drapes and aisles of Moroccan rugs. We design the full scenography, lighting and running order of the evening, right up to the fireworks.
 
 Conceived for couples who desire a majestic, theatrical experience for their guests, this theme pays tribute to the grandeur of Morocco's historic dynasties.
 
