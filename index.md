@@ -90,9 +90,9 @@ Explorer ce thème →
 
 Votre Mariage à Marrakech
 
-## Une Expertise Internationale Éprouvée
+## Depuis 2012 : 200 mariages et événements privés
 
-Implantée au cœur de Marrakech, Wedding Planner Marrakech déploie les clés des adresses les plus secrètes et coordonne l'élite des artisans d'art pour des festivités inoubliables.
+Implantée à Marrakech depuis 2012, notre équipe a organisé 200 mariages et événements privés, de 30 à 500 invités, à Marrakech et dans tout le Maroc. Nous connaissons les lieux, les artisans et les prestataires, et coordonnons tout pour vous.
 
 [ Explorer nos formules de mariage](https://www.weddingplanner-marrakech.com/mariages.html)
 

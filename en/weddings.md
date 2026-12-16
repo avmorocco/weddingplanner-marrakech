@@ -158,9 +158,13 @@ Expert answers from our specialists to prepare your Marrakech wedding in complet
 
 Spring (April to June) and autumn (September to November) usually bring warm days and mild evenings, ideal for outdoor celebrations. Summer is very hot during the day but pleasant at night, especially in the Agafay Desert.
 
+### How many guests can you host?
+
+We plan weddings and private events from 30 to 500 guests. Since 2012, we have planned 200 of them, in Marrakech and across Morocco.
+
 ### How far in advance should we start planning?
 
-To secure the most coveted Palmeraie palaces or private Agafay camps, we recommend 8 to 12 months. However, through our permanent Marrakech team, we frequently craft bespoke luxury weddings in 3 to 4 months.
+To secure the most coveted Palmeraie palaces or private Agafay camps, we recommend 8 to 12 months. However, through our permanent Marrakech team, we frequently craft bespoke luxury weddings in 3 to 4 months. The minimum lead time is 2 months.
 
 ### How do you handle civil, religious, or symbolic ceremonies?
 

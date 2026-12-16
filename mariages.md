@@ -158,9 +158,13 @@ Les réponses de nos spécialistes pour préparer votre mariage à Marrakech en 
 
 Le printemps (avril à juin) et l'automne (septembre à novembre) offrent en général des journées chaudes et des soirées douces, idéales pour célébrer en plein air. L'été est très chaud en journée mais agréable le soir, notamment dans le désert d'Agafay.
 
+### Combien d'invités pouvez-vous accueillir ?
+
+Nous organisons des mariages et événements privés de 30 à 500 invités. Depuis 2012, nous en avons organisé 200, à Marrakech et dans tout le Maroc.
+
 ### Combien de temps à l'avance faut-il commencer les préparatifs ?
 
-Pour privatiser les palais les plus demandés de la Palmeraie ou les campements exclusifs d'Agafay, nous préconisons un délai de 8 à 12 mois. Toutefois, grâce à notre réseau permanent à Marrakech, nous pouvons également concevoir des mariages sur-mesure d'exception en 3 à 4 mois.
+Pour privatiser les palais les plus demandés de la Palmeraie ou les campements exclusifs d'Agafay, nous préconisons un délai de 8 à 12 mois. Toutefois, grâce à notre réseau permanent à Marrakech, nous pouvons également concevoir des mariages sur-mesure d'exception en 3 à 4 mois. Le délai minimum est de 2 mois.
 
 ### Comment gérez-vous les démarches légales et religieuses ?
 
