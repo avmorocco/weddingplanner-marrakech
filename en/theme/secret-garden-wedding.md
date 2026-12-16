@@ -63,3 +63,7 @@ Knife-carved stucco arches, geometric turquoise and terracotta zellige tiles, an
 ### Intimate Melodies
 
 A classical string quartet reinterpreting modern favorites, followed by a harp and vocal duo during the ring exchange on the floral courtyard.
+
+## You may also like
+
+To find the riad, see [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html). For courtyard lighting: our [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html).

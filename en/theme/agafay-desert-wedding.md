@@ -61,3 +61,7 @@ Welcome by the rhythmic drums of Dakka Marrakchia, acoustic oud recital through 
 ### Desert Gastronomy
 
 Slow-braised lamb tajine with prickly pear, whole lamb roasted over open coals before guests, and cascading honey-almond pastries.
+
+## You may also like
+
+For the camp, see [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html). For the night in the desert: our [tent and stage rental](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html) and [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html).

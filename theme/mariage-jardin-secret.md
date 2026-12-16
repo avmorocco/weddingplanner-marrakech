@@ -63,3 +63,7 @@ Arcades en stuc ciselé au couteau, carreaux de zellige géométriques turquoise
 ### Musique Intimiste
 
 Quatuor à cordes réinterprétant des classiques modernes, suivi d'un duo harpe et voix au moment de l'échange des anneaux sur le patio fleuri.
+
+## À découvrir aussi
+
+Pour trouver le riad, voir [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html). Pour la lumière du patio : notre [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html).

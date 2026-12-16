@@ -197,3 +197,9 @@ Your Dream Starts Here
 ## Bring Your Celebration to Life
 
 Let us meet in Marrakech or arrange a confidential video consultation to sketch the first contours of your grand day.
+
+## You may also like
+
+Choose your style: [secret garden riad wedding](https://www.weddingplanner-marrakech.com/en/theme/secret-garden-wedding.html), [Arabian Nights wedding](https://www.weddingplanner-marrakech.com/en/theme/arabian-nights-wedding.html), [bohemian country wedding](https://www.weddingplanner-marrakech.com/en/theme/bohemian-wedding.html) or [Agafay Desert wedding](https://www.weddingplanner-marrakech.com/en/theme/agafay-desert-wedding.html).
+
+For the setting, compare [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html).

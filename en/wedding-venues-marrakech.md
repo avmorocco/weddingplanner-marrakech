@@ -167,3 +167,9 @@ For the most sought-after venues, we recommend 8 to 12 months. A bespoke wedding
 Yes: private riads, villas, private estates. Tell us what you have in mind; we check hours, sound levels and permits with the owner before any booking.
 
 *The venues listed are independent establishments: we are not affiliated with any of them. We can propose them and plan your wedding on site, subject to their availability and terms. Public information checked on 7 December 2026; capacities and prices are confirmed directly with each venue. Photos are mood images and do not show the venues listed.*
+
+## You may also like
+
+Palace: consider an [Arabian Nights wedding](https://www.weddingplanner-marrakech.com/en/theme/arabian-nights-wedding.html). Medina riad: a [secret garden riad wedding](https://www.weddingplanner-marrakech.com/en/theme/secret-garden-wedding.html). Palmeraie estate: a [bohemian country wedding](https://www.weddingplanner-marrakech.com/en/theme/bohemian-wedding.html). Desert: an [Agafay Desert wedding](https://www.weddingplanner-marrakech.com/en/theme/agafay-desert-wedding.html).
+
+To equip the venue: [tent and stage rental](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html) and [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html).

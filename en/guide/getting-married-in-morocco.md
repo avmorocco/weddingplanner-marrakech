@@ -78,3 +78,7 @@ Your country's consulate in Morocco for documents and recognition of the marriag
 - [Confédération suisse (DFAE) – Mariage au Maroc](https://www.dfae.admin.ch/content/dam/countries/countries-content/morocco/fr/Mariage-au-Maroc_FR.pdf)
 
 *Information checked on 26 November 2026 against the sources listed at the bottom of this page. Rules and required documents change: always confirm your situation with your consulate, an adoul or a notary. This page is not legal advice.*
+
+## You may also like
+
+Once the paperwork is under way, choose your setting among [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html) and your style: [secret garden riad wedding](https://www.weddingplanner-marrakech.com/en/theme/secret-garden-wedding.html) or [Arabian Nights wedding](https://www.weddingplanner-marrakech.com/en/theme/arabian-nights-wedding.html).

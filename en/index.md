@@ -157,3 +157,7 @@ Arab-Andalusian Music • View gallery
 Moroccan Tea Ceremony • View gallery
 
 ](https://www.weddingplanner-marrakech.com/en/gallery.html)
+
+## You may also like
+
+To find the setting, explore [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html), then choose your style: [secret garden riad wedding](https://www.weddingplanner-marrakech.com/en/theme/secret-garden-wedding.html) or [Arabian Nights wedding](https://www.weddingplanner-marrakech.com/en/theme/arabian-nights-wedding.html).

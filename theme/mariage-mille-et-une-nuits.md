@@ -81,3 +81,7 @@ Murs de miroirs aux reflets infinis, chandeliers de cristal à pampilles et lant
 ### Feu d'Artifice Synchronisé
 
 Spectacle pyrotechnique privé tiré au-dessus du bassin du palais, illuminant le ciel de Marrakech lors de la découpe du gâteau monumental.
+
+## À découvrir aussi
+
+Pour le palais ou le domaine, voir [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html). Pour les lanternes et l'éclairage : notre [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html).

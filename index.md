@@ -157,3 +157,7 @@ Musique Arabo-Andalouse • Voir la galerie
 Cérémonie du Thé • Voir la galerie
 
 ](https://www.weddingplanner-marrakech.com/galerie.html)
+
+## À découvrir aussi
+
+Pour trouver le cadre, découvrez [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html), puis choisissez votre univers : [mariage jardin secret en riad](https://www.weddingplanner-marrakech.com/theme/mariage-jardin-secret.html) ou [mariage Mille et Une Nuits](https://www.weddingplanner-marrakech.com/theme/mariage-mille-et-une-nuits.html).
