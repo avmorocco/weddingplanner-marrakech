@@ -19,3 +19,4 @@
 - 14/12 : PR #11 fusionnée (OK propriétaire), déployée et vérifiée en ligne (8 pages 200, nouveaux titres).
 - 14/12 : téléchargement Wikimedia arrêté après 11 essais (HTTP 429 persistant sur upload.wikimedia.org, thumb.wikimedia.org bloqué). Réessayer au prochain autopilot (script wm_dl.py, liste des photos dans le backlog).
 - 15/12 : PR #12 (questions longues en H2 + réponse courte : lieux, jardin secret, Mille et Une Nuits, FR/EN) fusionnée sur OK propriétaire, déployée, vérifiée en ligne. À suivre lundi : positions/CTR de ces 4 requêtes.
+- 16/12 : vidéo « 10 conseils SEO » analysée. PR #13 (maillage interne) et PR #14 (chiffres réels) ouvertes, en attente d'OK.

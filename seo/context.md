@@ -44,3 +44,10 @@ Volumes réels : voir `seo/keyword-map.md` (Planificateur Google Ads, 07/12/2026
 | location déco / décoration marrakech, décoration mariage marrakech | `location-decoration.html` / `en/rental-decor.html` |
 | location matériel / événementiel marrakech | `location.html` / `en/rental.html` |
 | location tentes / chapiteaux marrakech | `location-tentes-scenographie.html` / `en/rental-tents-staging.html` |
+
+## Faits confirmés par le propriétaire (16/12/2026)
+- Mariages depuis 2012.
+- 200 mariages et événements privés organisés.
+- Capacité : 30 invités minimum, 500 maximum.
+- Délai minimum : 2 mois.
+- Pas de fourchette de budget à publier.
