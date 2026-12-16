@@ -90,9 +90,9 @@ Explorer ce thème →
 
 Your Wedding in Marrakech
 
-## Proven International Excellence
+## Since 2012: 200 weddings and private events
 
-Based in Marrakech, Marrakech Wedding Planner unlocks the most confidential palaces and coordinates elite master craftsmen for truly unforgettable memories.
+Based in Marrakech since 2012, our team has planned 200 weddings and private events, from 30 to 500 guests, in Marrakech and across Morocco. We know the venues, the craftspeople and the suppliers, and coordinate everything for you.
 
 [Explore wedding collections](https://www.weddingplanner-marrakech.com/en/weddings.html)
 
