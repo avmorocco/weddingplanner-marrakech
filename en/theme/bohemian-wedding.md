@@ -61,3 +61,7 @@ Hand-thrown ceramics from master Safi potters, amber-tinted beldi handblown glas
 ### Musical Landscape
 
 Acoustic guitar and cello duo during twilight ceremony, followed by an indie folk live band, finishing with a deep house DJ set under the stars.
+
+## You may also like
+
+For the estate, see [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html). For an open-air reception: our [tent and stage rental](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html) and [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html).

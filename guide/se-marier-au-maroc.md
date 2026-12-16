@@ -78,3 +78,7 @@ Le consulat de votre pays au Maroc pour les pièces et la reconnaissance du mari
 - [Confédération suisse (DFAE) – Mariage au Maroc](https://www.dfae.admin.ch/content/dam/countries/countries-content/morocco/fr/Mariage-au-Maroc_FR.pdf)
 
 *Informations vérifiées le 26 novembre 2026 à partir des sources citées en bas de page. Les règles et les pièces demandées changent : confirmez toujours votre situation auprès de votre consulat, d'un adoul ou d'un notaire. Cette page n'est pas un conseil juridique.*
+
+## À découvrir aussi
+
+Une fois les démarches lancées, choisissez votre cadre parmi [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html) et votre univers : [mariage jardin secret en riad](https://www.weddingplanner-marrakech.com/theme/mariage-jardin-secret.html) ou [mariage Mille et Une Nuits](https://www.weddingplanner-marrakech.com/theme/mariage-mille-et-une-nuits.html).

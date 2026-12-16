@@ -61,3 +61,7 @@ Vaisselle en céramique façonnée à la main par des potiers de Safi, verres so
 ### Univers Musical
 
 Duo de guitare acoustique et violoncelle lors de la cérémonie au crépuscule, suivi d'un set live guinguette folk puis d'un DJ set deep house sous les étoiles.
+
+## À découvrir aussi
+
+Pour le domaine, voir [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html). Pour la réception en plein air : notre [location de tentes et scènes](https://www.weddingplanner-marrakech.com/location-tentes-scenographie.html) et notre [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html).

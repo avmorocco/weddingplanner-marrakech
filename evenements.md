@@ -91,3 +91,7 @@ Discrétion & Rigueur
 ## Engagement de Confidentialité Absolue
 
 Toutes nos équipes et nos prestataires partenaires opèrent sous accord de confidentialité strict (NDA). Nous garantissons la protection de l'image de vos invités, la sécurité des personnalités publiques et un accès entièrement restreint aux espaces privatisés.
+
+## À découvrir aussi
+
+Pour vos réceptions, voir [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html) et notre [location de tentes et scènes](https://www.weddingplanner-marrakech.com/location-tentes-scenographie.html).

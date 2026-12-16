@@ -167,3 +167,9 @@ Pour les lieux les plus demandés, nous préconisons 8 à 12 mois. Un mariage su
 Oui : riads privatisés, villas, domaines privés. Dites-nous ce que vous imaginez ; nous vérifions avec le propriétaire les horaires, le niveau sonore et les autorisations avant toute réservation.
 
 *Les lieux cités sont des établissements indépendants : nous ne sommes affiliés à aucun d'eux. Nous pouvons vous les proposer et organiser votre mariage sur place, selon leurs disponibilités et conditions. Informations publiques vérifiées le 7 décembre 2026 ; capacités et tarifs se confirment directement avec chaque lieu. Les photos sont des images d'ambiance et ne représentent pas les lieux cités.*
+
+## À découvrir aussi
+
+Palace ou palais : pensez au [mariage Mille et Une Nuits](https://www.weddingplanner-marrakech.com/theme/mariage-mille-et-une-nuits.html). Riad de la Médina : au [mariage jardin secret en riad](https://www.weddingplanner-marrakech.com/theme/mariage-jardin-secret.html). Domaine de la Palmeraie : au [mariage bohème champêtre](https://www.weddingplanner-marrakech.com/theme/mariage-boheme.html). Désert : au [mariage dans le désert d'Agafay](https://www.weddingplanner-marrakech.com/theme/mariage-desert-agafay.html).
+
+Pour équiper le lieu : [location de tentes et scènes](https://www.weddingplanner-marrakech.com/location-tentes-scenographie.html) et [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html).

@@ -61,3 +61,7 @@ Accueil au son des tambours et trompettes de la Dakka Marrakchia, récital d'oud
 ### Gastronomie du Désert
 
 Tajines nobles d'agneau confit aux figues de barbarie, méchoui rôti à la braise devant les convives et cascade de pâtisseries au miel et fleur d'oranger.
+
+## À découvrir aussi
+
+Pour le campement, voir [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html). Pour la nuit dans le désert : notre [location de tentes et scènes](https://www.weddingplanner-marrakech.com/location-tentes-scenographie.html) et notre [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html).

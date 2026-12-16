@@ -81,3 +81,7 @@ Infinite mirror halls, crystal pendant chandeliers, and monumental royal lantern
 ### Synchronized Fireworks
 
 Private fireworks display over the palace reflecting pool, illuminating the Marrakech night sky during the cutting of the monumental cake.
+
+## You may also like
+
+For the palace or estate, see [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html). For lanterns and lighting: our [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html).

@@ -197,3 +197,9 @@ Votre Rêve Commence Ici
 ## Donnez Vie à Votre Célébration
 
 Rencontrons-nous à Marrakech ou lors d'un entretien visio confidentiel pour esquisser ensemble les premiers contours de votre grand jour.
+
+## À découvrir aussi
+
+Choisissez votre univers : [mariage jardin secret en riad](https://www.weddingplanner-marrakech.com/theme/mariage-jardin-secret.html), [mariage Mille et Une Nuits](https://www.weddingplanner-marrakech.com/theme/mariage-mille-et-une-nuits.html), [mariage bohème champêtre](https://www.weddingplanner-marrakech.com/theme/mariage-boheme.html) ou [mariage dans le désert d'Agafay](https://www.weddingplanner-marrakech.com/theme/mariage-desert-agafay.html).
+
+Pour le cadre, comparez [les meilleurs lieux de mariage à Marrakech](https://www.weddingplanner-marrakech.com/lieux-mariage-marrakech.html).

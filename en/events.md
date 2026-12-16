@@ -91,3 +91,7 @@ Discretion & Rigor
 ## Strict Confidentiality Guarantee
 
 All our staff and partner artisans operate under rigorous Non-Disclosure Agreements (NDAs). We guarantee total image protection, executive security, and strictly gated venue access.
+
+## You may also like
+
+For receptions, see [the best wedding venues in Marrakech](https://www.weddingplanner-marrakech.com/en/wedding-venues-marrakech.html) and our [tent and stage rental](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html).
