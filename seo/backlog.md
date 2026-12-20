@@ -25,7 +25,7 @@
 - [x] PR #6 ouverte le 07/12. (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
 - [x] PR #7 ouverte le 07/12 (H1 accueil FR/EN). `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
 - [ ] `en/team.html` (supprimée, 301 vers `/en/`) reçoit encore des impressions « marrakech wedding planner » : rien à faire, suivre la disparition.
-- [ ] `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
+- [~] (PR #15 ouverte 20/12) `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
 - [ ] Requête « location chapiteaux marrakech » : envisager le mot « chapiteau » sur la page Tentes si le propriétaire confirme qu'il loue des chapiteaux.
 - [ ] Requête « decoration mariage marrakech » : page Décoration en position ~65.
 

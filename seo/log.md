@@ -21,3 +21,4 @@
 - 15/12 : PR #12 (questions longues en H2 + réponse courte : lieux, jardin secret, Mille et Une Nuits, FR/EN) fusionnée sur OK propriétaire, déployée, vérifiée en ligne. À suivre lundi : positions/CTR de ces 4 requêtes.
 - 16/12 : vidéo « 10 conseils SEO » analysée. PR #13 (maillage interne) et PR #14 (chiffres réels) ouvertes, en attente d'OK.
 - 16/12 : PR #13 (maillage) et #14 (chiffres réels) fusionnées sur OK propriétaire, déployées, vérifiées en ligne (contenu présent, 0 erreur de rendu). À suivre lundi : positions des 6 pages cibles du maillage.
+- 20/12 : piste reçue de l'autre session (cannibalisation location.html / mobilier / décoration). PR #15 ouverte, en attente d'OK.
