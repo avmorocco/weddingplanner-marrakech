@@ -24,3 +24,4 @@
 - 20/12 : piste reçue de l'autre session (cannibalisation location.html / mobilier / décoration). PR #15 ouverte, en attente d'OK.
 - 21/12 : autopilot. Site OK. GSC 12–18/12 : 518 impr. (+46 %), 2 clics, pos. 46,8. PR #16 ouverte (descriptions chiffrées). PR #15 en attente. Wikimedia toujours 429.
 - 21/12 : PR #15 (location hub) et #16 (descriptions chiffrées) fusionnées sur OK propriétaire, déployées, vérifiées en ligne.
+- 21/12 : le propriétaire a demandé l'indexation des 6 pages modifiées (/, location, mariages, en/, en/weddings, en/rental ; dernières explorations du 18/11 au 20/12). Lundi 28/12 : vérifier lastCrawlTime (INSPECT_URL) et que les titres/descriptions affichés sont les nouveaux.
