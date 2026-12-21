@@ -4,7 +4,7 @@ Canonical: [Mariage à Marrakech – Formules, Lieux de Réception & Organisatio
 
 Locale: fr
 
-Purpose: Découvrez nos formules de mariage haute couture à Marrakech : étapes d'accompagnement sur-mesure, palais privatisés, désert d'Agafay, FAQ et conciergerie privée.
+Purpose: Organiser votre mariage à Marrakech : formules sur-mesure, lieux de réception et FAQ. 200 mariages et événements privés depuis 2012, de 30 à 500 invités.
 
 Content updated: 2026-11-26
 
