@@ -24,6 +24,8 @@ Furniture, tents, lanterns and candles, tableware, table linen and traditional e
 
 ## Our Rental Collections
 
+The essentials: our [tent and stage rental](https://www.weddingplanner-marrakech.com/en/rental-tents-staging.html), [decor rental](https://www.weddingplanner-marrakech.com/en/rental-decor.html), [candle and lantern rental](https://www.weddingplanner-marrakech.com/en/rental-candles-lights.html), [tableware rental](https://www.weddingplanner-marrakech.com/en/rental-tableware.html) and [furniture and chair rental](https://www.weddingplanner-marrakech.com/en/rental-furniture.html).
+
 Choose a collection to browse its items, add them to your quote and we will reply with a personalised proposal.
 
 [

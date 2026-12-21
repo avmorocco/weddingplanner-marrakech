@@ -1,6 +1,6 @@
-# Location de Mobilier & Matériel Événementiel de Prestige à Marrakech
+# Location événementielle à Marrakech : tentes, déco, lumières, mobilier
 
-Canonical: [Location de Mobilier & Matériel Événementiel de Prestige à Marrakech](https://www.weddingplanner-marrakech.com/location.html)
+Canonical: [Location événementielle à Marrakech : tentes, déco, lumières, mobilier](https://www.weddingplanner-marrakech.com/location.html)
 
 Locale: fr
 
@@ -23,6 +23,8 @@ Mobilier, tentes, lanternes et bougies, art de la table, linge de table et anima
 234 articles dans 7 collections
 
 ## Nos Collections en Location
+
+Les essentiels : notre [location de tentes et scènes](https://www.weddingplanner-marrakech.com/location-tentes-scenographie.html), notre [location de décoration](https://www.weddingplanner-marrakech.com/location-decoration.html), notre [location de bougies et lanternes](https://www.weddingplanner-marrakech.com/location-bougies-lumieres.html), notre [location de vaisselle](https://www.weddingplanner-marrakech.com/location-art-de-la-table.html) et notre [location de mobilier et chaises](https://www.weddingplanner-marrakech.com/location-mobilier.html).
 
 Choisissez une collection pour découvrir ses articles, ajoutez-les à votre devis et nous revenons vers vous avec une proposition personnalisée.
 
