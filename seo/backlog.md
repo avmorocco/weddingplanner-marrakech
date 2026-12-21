@@ -10,7 +10,7 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
-- [~] PR #16 ouverte le 21/12 : descriptions accueil + Mariages FR/EN avec chiffres réels (accueil FR pos. 12, CTR ~1 %).
+- [x] PR #16 en ligne le 21/12 : descriptions accueil + Mariages FR/EN avec chiffres réels (accueil FR pos. 12, CTR ~1 %).
 - [ ] EN « marrakech wedding planner(s) » : positions 67–86 sur /en/ malgré titre/H1 ciblés → problème d'autorité (avis, Google Business Profile, annuaires), pas de contenu.
 - [x] PR #11 ouverte le 14/12 : Bougies, Art de la table, Linge, Animations (FR/EN), en attente de « OK PR 11 ».
 - [x] PR #10 fusionnée le 11/12 et vérifiée en ligne : fil d'Ariane unique et nommé sur les 46 pages.
@@ -27,7 +27,7 @@
 - [x] PR #6 ouverte le 07/12. (filtre questions longues, 03/12) : « how to get married in morocco » = 13 impressions, position 50,7 sur en/guide/getting-married-in-morocco.html. Ajouter un H2 « How to get married in Morocco » + réponse en 2 phrases (faits déjà sourcés de la page), et l'équivalent FR « Comment se marier au Maroc ? » sur guide/se-marier-au-maroc.html. Suivre aussi « marrying a moroccan » (2 impr.).
 - [x] PR #7 ouverte le 07/12 (H1 accueil FR/EN). `/en/` : la page d'accueil EN reçoit les impressions « marrakech wedding planner(s) » (pos. ~70–77). Vérifier titre/H1/intro EN orientés « Marrakech wedding planner ».
 - [ ] `en/team.html` (supprimée, 301 vers `/en/`) reçoit encore des impressions « marrakech wedding planner » : rien à faire, suivre la disparition.
-- [~] (PR #15 ouverte 20/12) `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
+- [x] (PR #15 en ligne 21/12) `location.html` capte des requêtes destinées aux sous-pages (chaise, déco, mobilier) : renforcer les liens de location.html vers les sous-pages avec des ancres descriptives.
 - [ ] Requête « location chapiteaux marrakech » : envisager le mot « chapiteau » sur la page Tentes si le propriétaire confirme qu'il loue des chapiteaux.
 - [ ] Requête « decoration mariage marrakech » : page Décoration en position ~65.
 
