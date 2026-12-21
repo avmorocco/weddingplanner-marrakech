@@ -22,3 +22,4 @@
 - 16/12 : vidéo « 10 conseils SEO » analysée. PR #13 (maillage interne) et PR #14 (chiffres réels) ouvertes, en attente d'OK.
 - 16/12 : PR #13 (maillage) et #14 (chiffres réels) fusionnées sur OK propriétaire, déployées, vérifiées en ligne (contenu présent, 0 erreur de rendu). À suivre lundi : positions des 6 pages cibles du maillage.
 - 20/12 : piste reçue de l'autre session (cannibalisation location.html / mobilier / décoration). PR #15 ouverte, en attente d'OK.
+- 21/12 : autopilot. Site OK. GSC 12–18/12 : 518 impr. (+46 %), 2 clics, pos. 46,8. PR #16 ouverte (descriptions chiffrées). PR #15 en attente. Wikimedia toujours 429.

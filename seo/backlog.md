@@ -10,6 +10,8 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [~] PR #16 ouverte le 21/12 : descriptions accueil + Mariages FR/EN avec chiffres réels (accueil FR pos. 12, CTR ~1 %).
+- [ ] EN « marrakech wedding planner(s) » : positions 67–86 sur /en/ malgré titre/H1 ciblés → problème d'autorité (avis, Google Business Profile, annuaires), pas de contenu.
 - [x] PR #11 ouverte le 14/12 : Bougies, Art de la table, Linge, Animations (FR/EN), en attente de « OK PR 11 ».
 - [x] PR #10 fusionnée le 11/12 et vérifiée en ligne : fil d'Ariane unique et nommé sur les 46 pages.
 - [ ] Photos libres (Wikimedia Commons) pour la page lieux, demandées par le propriétaire le 07/12. Téléchargement bloqué le 07/12 (HTTP 429, retry-after 605 s sur upload.wikimedia.org depuis l'adresse de la session). Réessayer (curl un fichier à la fois, attendre), ou utiliser les fichiers envoyés par le propriétaire. Vérifier visuellement chaque photo avant usage ; crédit « Photo : auteur, licence, via Wikimedia Commons » avec lien vers la page du fichier.
