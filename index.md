@@ -4,7 +4,7 @@ Canonical: [Wedding Planner Marrakech – Organisation de Mariages de Luxe & Sc�
 
 Locale: fr
 
-Purpose: Wedding Planner d'exception à Marrakech : conception de mariages de luxe sur-mesure dans le désert d'Agafay, palais de la Palmeraie et riads confidentiels.
+Purpose: Wedding planner à Marrakech depuis 2012 : 200 mariages et événements privés, de 30 à 500 invités. Palais de la Palmeraie, riads, désert d'Agafay et tout le Maroc.
 
 Content updated: 2026-11-26
 

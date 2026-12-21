@@ -4,7 +4,7 @@ Canonical: [Wedding Planner Marrakech – Luxury Destination Weddings & Bespoke 
 
 Locale: en
 
-Purpose: Premier luxury wedding planner in Marrakech: bespoke destination weddings, 5-star desert bivouacs in Agafay, palatial receptions, and private concierge.
+Purpose: Wedding planner in Marrakech since 2012: 200 weddings and private events, from 30 to 500 guests. Palmeraie palaces, riads, the Agafay Desert and across Morocco.
 
 Content updated: 2026-11-26
 

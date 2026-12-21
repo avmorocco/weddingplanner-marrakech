@@ -4,7 +4,7 @@ Canonical: [Luxury Weddings in Marrakech – Collections, Venues & Bespoke Plann
 
 Locale: en
 
-Purpose: Explore our haute-couture wedding collections in Marrakech: bespoke planning milestones, private palace buyouts, Agafay Desert camps, FAQ, and private concierge.
+Purpose: Plan your wedding in Marrakech: bespoke collections, venues and FAQ. 200 weddings and private events since 2012, from 30 to 500 guests.
 
 Content updated: 2026-11-26
 
