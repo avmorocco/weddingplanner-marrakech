@@ -4,7 +4,7 @@ Site statique HTML/CSS/JS bilingue FR / EN, sans build : mariages, événements 
 
 ## Règles à ne pas enfreindre
 - **Un push sur `main` met le site en ligne** (OVH, `.github/workflows/deploy-ovh.yml`). Une branche et une pull request par sujet. Ne fusionner que sur accord du propriétaire (« OK PR n »).
-- **Ce dépôt est public et presque tout y est publié**, ce fichier compris (seuls `.git/`, `.github/` et `.gitignore` sont exclus). Aucune note interne, aucun mot de passe, aucune donnée client.
+- **Ce dépôt est public et presque tout y est publié sur le site** (seuls `.git/`, `.github/`, `.claude/` et `.gitignore` sont exclus). Aucune note interne, aucun mot de passe, aucune donnée client.
 - Le déploiement ne supprime rien sur le serveur : une page retirée du dépôt reste en ligne.
 - Ne pas toucher sans demande explicite : `.htaccess`, `.github/`, `envoi-devis.php`, coordonnées, balises Google.
 - Ne pas envoyer de formulaire de test sur le site en ligne : il part vers la vraie boîte mail.
