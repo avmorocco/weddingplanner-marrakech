@@ -61,7 +61,7 @@ jobs:
           set net:max-retries 2
           set net:timeout 30
           mirror --reverse --verbose --parallel=4 \
-            --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .gitignore \
+            --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .claude/ --exclude-glob .gitignore \
             ./ $REMOTE_DIR/
           bye
           LFTP
