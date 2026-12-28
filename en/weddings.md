@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Haute Couture Event Planning
 
-**Exceptional Weddings in Marrakech**
+**Wedding in Marrakech: Bespoke Planning**
 
 Masterful craftsmanship to design a timeless celebration, from confidential preparations to the final starry twinkle.
 

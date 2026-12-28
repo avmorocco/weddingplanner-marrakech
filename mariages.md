@@ -16,7 +16,7 @@ Maintenance owner: Wedding Planner Marrakech (site owner)
 
 Haute Couture Événementielle
 
-**Mariages d'Exception à Marrakech**
+**Mariage à Marrakech : organisation sur-mesure**
 
 Un accompagnement d'orfèvre pour concevoir une célébration intemporelle, des préparatifs confidentiels jusqu'au dernier éclat d'étoile.
 
