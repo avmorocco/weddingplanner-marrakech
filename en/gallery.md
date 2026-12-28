@@ -143,3 +143,51 @@ Palaces & Riads
 Nighttime Magic
 
 ### Golden Palms & Velvet
+
+Parties & Lighting
+
+### Amber Beams
+
+Parties & Lighting
+
+### Ballet of Light
+
+Parties & Lighting
+
+### Lounge & Live Band
+
+Parties & Lighting
+
+### DJ Set & Colours
+
+Parties & Lighting
+
+### Tropical Night
+
+Parties & Lighting
+
+### Disco Ball Sky
+
+Parties & Lighting
+
+### Art Deco Stage
+
+Parties & Lighting
+
+### Vintage Spotlights
+
+Parties & Lighting
+
+### String Orchestra
+
+Parties & Lighting
+
+### Chandelier Ball
+
+Parties & Lighting
+
+### Show & Candlelight
+
+Parties & Lighting
+
+### Live Under the Flowers
