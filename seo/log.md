@@ -26,3 +26,4 @@
 - 21/12 : PR #15 (location hub) et #16 (descriptions chiffrées) fusionnées sur OK propriétaire, déployées, vérifiées en ligne.
 - 21/12 : le propriétaire a demandé l'indexation des 6 pages modifiées (/, location, mariages, en/, en/weddings, en/rental ; dernières explorations du 18/11 au 20/12). Lundi 28/12 : vérifier lastCrawlTime (INSPECT_URL) et que les titres/descriptions affichés sont les nouveaux.
 - 28/12 : autopilot. Site OK sauf /.claude/CLAUDE.md exposé (reste du déploiement PR #17). GSC 19–25/12 : 643 impr. (+24 %), 2 clics, pos. 46,3. PR #19 ouverte (H1 Mariages). location, mariages, en/rental pas encore revisitées par Google.
+- 28/12 : PR #19 (H1 Mariages) fusionnée sur OK propriétaire, déployée, vérifiée. Le propriétaire a envoyé 15 photos de soirées (14 distinctes, aucune déjà sur le site) : format 736 px et noms type Pinterest → droits à confirmer avant usage.
