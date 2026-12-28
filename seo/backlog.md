@@ -1,6 +1,8 @@
 # Backlog
 
 ## En attente du propriétaire
+- [ ] Supprimer sur OVH le dossier /.claude/ (fichier CLAUDE.md en ligne, 200 le 28/12, envoyé avant l'exclusion de la PR #18). Ou m'autoriser une règle .htaccess qui bloque /.claude/.
+- [ ] Redemander l'indexation de location.html, mariages.html, en/rental.html (pas revisitées au 28/12).
 - [ ] Photos des lieux de mariage : dossiers de presse des hôtels (droit d'usage avec crédit) ou photos de ses propres mariages dans ces lieux.
 - [ ] Confirmer qu'une demande test du formulaire de contact arrive dans Gmail (envoi réel depuis OVH jamais vérifié).
 - [ ] Page budget : budget minimum, mode de calcul des honoraires, 2–3 exemples réels (lieu, invités, budget).
@@ -10,6 +12,7 @@
 - [ ] Inscriptions annuaires mariage (Arabia Weddings, Wezoree, Mariages.net, Zankyou) : à faire par le propriétaire.
 
 ## Idées d'amélioration (à proposer en PR, une ou deux par semaine)
+- [~] PR #19 ouverte le 28/12 : H1 Mariages FR/EN.
 - [x] PR #16 en ligne le 21/12 : descriptions accueil + Mariages FR/EN avec chiffres réels (accueil FR pos. 12, CTR ~1 %).
 - [ ] EN « marrakech wedding planner(s) » : positions 67–86 sur /en/ malgré titre/H1 ciblés → problème d'autorité (avis, Google Business Profile, annuaires), pas de contenu.
 - [x] PR #11 ouverte le 14/12 : Bougies, Art de la table, Linge, Animations (FR/EN), en attente de « OK PR 11 ».
